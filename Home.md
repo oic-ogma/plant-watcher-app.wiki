@@ -2,4 +2,4 @@
 
 我々の素晴らしき水耕栽培プロジェクトへ！
 
-![](http://imgur.com/a/iVnjb)
+![](http://i.imgur.com/nyndqa3.png)
